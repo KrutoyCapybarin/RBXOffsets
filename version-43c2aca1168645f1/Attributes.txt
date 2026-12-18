@@ -1,0 +1,17 @@
+Instance::Attributes = 0x38
+Attribute::Step = 0x58
+Attribute::Hops = 0x3
+Attribute::ArrayField = 0x8
+Attribute::CountField = 0x10
+Element::TypeID = 0x8
+Element::Value = 0x18
+Element::StringSize = 0x28
+Element::StringCap = 0x30
+KeyPtr::Data = 0x0
+KeyPtr::Size = 0x10
+TypeIds::Vector3 = 0x937fb80
+TypeIds::Vector3_28 = 0x937fcc0
+TypeIds::String = 0x937fd10
+TypeIds::Vector3_88 = 0x937fd60
+TypeIds::Vector3_68 = 0x937fdb0
+TypeIds::Color3 = 0x937ffe0

@@ -1,0 +1,39 @@
+{
+    "Source": "https://CapyWare.fun",
+    "Roblox Version": "version-43c2aca1168645f1",
+    "Dumper Version": "1.0.0",
+    "Dumped With": "CSDP (CapySDumPer)",
+    "Dumped At": "14:58 18/12/2026",
+    "Source Code": "https://CapyWare.fun",
+    "Discord": "https://CapyWare.fun",
+    "Total Offsets": 17,
+    "AttrOffsets": {
+        "Instance": {
+            "Attributes": "0x38"
+        },
+        "Attribute": {
+            "Step": "0x58",
+            "Hops": "0x3",
+            "ArrayField": "0x8",
+            "CountField": "0x10"
+        },
+        "Element": {
+            "TypeID": "0x8",
+            "Value": "0x18",
+            "StringSize": "0x28",
+            "StringCap": "0x30"
+        },
+        "KeyPtr": {
+            "Data": "0x0",
+            "Size": "0x10"
+        },
+        "TypeIds": {
+            "Vector3": "0x937fb80",
+            "Vector3_28": "0x937fcc0",
+            "String": "0x937fd10",
+            "Vector3_88": "0x937fd60",
+            "Vector3_68": "0x937fdb0",
+            "Color3": "0x937ffe0"
+        }
+    }
+}
